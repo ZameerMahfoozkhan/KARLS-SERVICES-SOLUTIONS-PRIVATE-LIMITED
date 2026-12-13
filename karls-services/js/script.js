@@ -1,5 +1,5 @@
 /**
- * KARLS SERVICES - HOME APPLIANCE REPAIR WEBSITE
+ * CLIMNEXA - HOME APPLIANCE REPAIR WEBSITE
  * Vanilla JavaScript: Mobile Menu, FAQ Accordion, WhatsApp Form, Animations
  */
 
@@ -222,19 +222,19 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
       }
 
-      // Exact formatted WhatsApp message for Climnexa Sales & Services:
+      // Exact formatted WhatsApp message for CLIMNEXA:
       const formattedMessage =
-`Hello CLIMNEXA SALES & SERVICES,
+`Hello CLIMNEXA,
 
-I would like to enquire about appliance sales / service / maintenance.
+I would like to book a repair / request a service for my home appliance.
 
 Name: ${nameVal}
 Mobile: ${mobileVal}
-Service Required: ${applianceVal}
+Appliance: ${applianceVal}
 Location: ${locationVal}
-Details / Problem: ${problemVal}
+Issue Description: ${problemVal}
 
-Please contact me regarding the service.
+Please contact me for repair assistance.
 
 Thank you.`;
 

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   KARLS SERVICES - HOME APPLIANCE REPAIR WEBSITE
+   CLIMNEXA (KARLS SERVICES SOLUTIONS PVT. LTD.) - HOME APPLIANCE REPAIR
    Main Stylesheet: Modern, Responsive, Accessible
    Colors:
      Primary: #102C50 (Dark Navy Blue)
@@ -468,6 +468,7 @@ ol {
 .main-navigation {
   display: flex;
   align-items: center;
+  gap: 1.75rem;
 }
 
 .nav-menu {
@@ -823,7 +824,7 @@ ol {
 }
 
 /* --------------------------------------------------------------------------
-   Services Section (14 Services Filterable Grid)
+   Services Section (Home Appliance Repair Grid)
    -------------------------------------------------------------------------- */
 .services-filter-bar {
   display: flex;
@@ -891,8 +892,8 @@ ol {
 
 .services-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 2rem;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
 }
 
 .service-card {
@@ -950,7 +951,7 @@ ol {
 }
 
 .service-content {
-  padding: 1.75rem 1.5rem;
+  padding: 1.45rem 1.25rem;
   display: flex;
   flex-direction: column;
   flex-grow: 1;
@@ -993,8 +994,8 @@ ol {
 
 .service-card-actions {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0.75rem;
+  grid-template-columns: 1fr;
+  gap: 0.6rem;
   margin-top: auto;
 }
 
@@ -2621,6 +2622,12 @@ textarea.form-control {
 
   .services-grid {
     grid-template-columns: repeat(2, 1fr);
+    gap: 1.75rem;
+  }
+
+  .service-card-actions {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
   }
 
   .highlights-grid {
@@ -2698,6 +2705,7 @@ textarea.form-control {
     height: calc(100vh - var(--header-height));
     background-color: var(--color-white);
     flex-direction: column;
+    gap: 0;
     padding: 2rem 1.5rem;
     box-shadow: 0 10px 25px rgba(16, 44, 80, 0.15);
     transform: translateX(100%);
@@ -2769,8 +2777,12 @@ textarea.form-control {
     width: 100%;
   }
 
-  .hero-actions .btn {
+  .hero-actions .btn,
+  .cta-actions .btn {
     width: 100%;
+    white-space: normal;
+    text-align: center;
+    line-height: 1.35;
   }
 
   .features-grid {
