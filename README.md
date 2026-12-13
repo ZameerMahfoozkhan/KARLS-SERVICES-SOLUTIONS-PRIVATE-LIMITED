@@ -1,8 +1,8 @@
-# CLIMNEXA – Home Appliance Repair & Maintenance Website
+# CLIMNEXA – Home Appliance Repair Website
 
 Official website for **CLIMNEXA**, operated by **KARLS SERVICES SOLUTIONS PRIVATE LIMITED**.
 
-A modern, responsive, and lightweight website for home appliance repair, doorstep appliance maintenance, and professional repair services in Lucknow, Uttar Pradesh.
+A modern, responsive, and lightweight website for home appliance repair, doorstep appliance servicing, and professional repair services in Lucknow, Uttar Pradesh.
 
 ---
 
@@ -21,14 +21,14 @@ A modern, responsive, and lightweight website for home appliance repair, doorste
 
 ## 🛠️ Home Appliance Repair Portfolio (8 Services)
 
-1. **AC Repair & Maintenance** – Split, window, and inverter AC diagnostics, cooling fault repair, gas refilling, and coil cleaning.
-2. **Washing Machine Repair & Maintenance** – Top-load and front-load washer drainage, spinning, drum bearing, and motor repairs.
-3. **Refrigerator Repair & Maintenance** – Single-door, double-door & frost-free fridge cooling restoration, thermostat, and gas recharging.
-4. **LED TV Repair & Maintenance** – LED, LCD & Smart TV display panel troubleshooting, backlight strip fixes, sound, and board repairs.
-5. **RO Purifier Repair & Maintenance** – Domestic RO water purifier servicing, multi-stage filter replacement, and membrane care.
-6. **Microwave Repair & Maintenance** – Solo, grill, and convection microwave heating magnetron fixes, door switches, and touch panel repairs.
-7. **Chimney Repair & Maintenance** – Kitchen chimney filter deep degreasing, duct servicing, and suction motor repairs.
-8. **Geyser Repair & Maintenance** – Electric storage and instant water geyser heating element replacement, thermostat fixes, and tank descaling.
+1. **AC Repair** – Split, window, and inverter AC diagnostics, cooling fault repair, gas refilling, and coil cleaning.
+2. **Washing Machine Repair** – Top-load and front-load washer drainage, spinning, drum bearing, and motor repairs.
+3. **Refrigerator Repair** – Single-door, double-door & frost-free fridge cooling restoration, thermostat, and gas recharging.
+4. **LED TV Repair** – LED, LCD & Smart TV display panel troubleshooting, backlight strip fixes, sound, and board repairs.
+5. **RO Purifier Repair** – Domestic RO water purifier servicing, multi-stage filter replacement, and membrane care.
+6. **Microwave Repair** – Solo, grill, and convection microwave heating magnetron fixes, door switches, and touch panel repairs.
+7. **Chimney Repair** – Kitchen chimney filter deep degreasing, duct servicing, and suction motor repairs.
+8. **Geyser Repair** – Electric storage and instant water geyser heating element replacement, thermostat fixes, and tank descaling.
 
 ---
 
